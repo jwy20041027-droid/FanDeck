@@ -3,6 +3,7 @@
 ![macOS 26+](https://img.shields.io/badge/macOS-26%2B-000000?logo=apple&logoColor=white)
 ![Swift 6.0](https://img.shields.io/badge/Swift-6.0-F05138?logo=swift&logoColor=white)
 ![Version 1.1.0](https://img.shields.io/badge/version-1.1.0-10b981)
+[![Download 1.1.0](https://img.shields.io/badge/download-1.1.0-2563eb?logo=github)](https://github.com/jwy20041027-droid/FanDeck/releases/latest)
 ![Signing ad-hoc](https://img.shields.io/badge/signing-ad--hoc-f59e0b)
 ![Made by DeepSeekV4.1 & Roxyiiii](https://img.shields.io/badge/made%20by-DeepSeekV4.1%20%26%20Roxyiiii-6366f1)
 
@@ -27,7 +28,7 @@ FanDeck 是一个原生 macOS 风扇控制 App：默认不接管风扇，跟随�
 
 ## 直接使用
 
-1. 打开 `/Applications/FanDeck.app`（或把 `dist/FanDeck.app` 拖进“应用程序”文件夹）。
+1. 前往 [Releases](https://github.com/jwy20041027-droid/FanDeck/releases/latest) 下载最新 `FanDeck-1.1.0.zip`，解压并把 `FanDeck.app` 拖进「应用程序」文件夹；本机也可以直接打开已安装的 `/Applications/FanDeck.app`。如果系统提示无法验证开发者，请右键 App 选择「打开」，或执行 `xattr -dr com.apple.quarantine /Applications/FanDeck.app`。
 2. 首次打开或从旧版升级助手时，按界面提示完成**一次**管理员授权；助手就绪后显示 **「常驻助手在线」**，主界面会显示两个风扇的实时转速、五项传感器读数与四档按钮。
 3. 在主窗口或菜单栏选择档位。想从控制中心切换，按下一节做一次性的快捷指令导入与控件添加。
 4. 如果同时开着 Leaf 等其它控速工具，建议先退出它们或把它们的风扇控制交还系统；否则对方会把风扇重新写回自己的预设，本机实测中就出现过 FanDeck 处于「跟随系统」但 Leaf 仍把双风扇压在约 5,440 RPM 的情况，FanDeck 会如实把这种状态标成「外部控制」。
