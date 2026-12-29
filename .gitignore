@@ -1,0 +1,16 @@
+# SwiftPM 构建缓存
+.build/
+.swiftpm/
+*.xcodeproj/
+*.xcworkspace/
+
+# 打包产物（源码不提交 App、ZIP 与发布归档；发布包随 GitHub Releases 分发）
+dist/
+*.out
+
+# 本机调试探针与临时日志（含本机绝对路径，不公开）
+probe/
+*.log
+
+# macOS
+.DS_Store
